@@ -4,8 +4,8 @@ import requests
 
 app = Flask(__name__)
 
-BOT_TOKEN = '7946819242:AAFKZP1uLc0n62LR_OXUJBkc0Po8bvVYNXg' 
-ADMIN_ID = 6159357235   
+BOT_TOKEN = '8265571996:AAFerdYp8NTUOHqo8Ns8vDjNopc0nAE0APU' 
+ADMIN_ID = 5951773532
 
 @app.route('/')
 def index():
